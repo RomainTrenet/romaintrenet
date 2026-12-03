@@ -18,8 +18,10 @@
 /web/sites/*/files-private
 
 # Ignore paths that may contain temporary files
-/tmp
-/private
+/tmp/*
+!/tmp/.gitkeep
+/private/*
+!/private/.gitkeep
 /web/sites/*/translations
 /web/sites/*/tmp
 /web/sites/*/cache
