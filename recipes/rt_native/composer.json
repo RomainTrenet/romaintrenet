@@ -1,0 +1,22 @@
+{
+    "name": "rt/rt_native",
+    "description": "Installs and configures the RT starterkit with native theme.",
+    "type": "drupal-recipe",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Romain Trenet",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "rt/rt_core": "*"
+    },
+    "extra": {
+        "drupal-recipe": {
+            "paths": [
+                "recipe.yml"
+            ]
+        }
+    }
+}
