@@ -7,8 +7,7 @@
     "build": "vite build",
     "dev:css": "sass --style=expanded --source-map --load-path=node_modules src/scss:dist/css --watch",
     "dev:js": "vite build --watch --mode=development",
-    "dev": "run-p dev:css dev:js serve",
-    "serve": "browser-sync start --proxy $DDEV_PRIMARY_URL --no-https --files \"dist/**/*\" --port 3001 --ui-port 3000"
+    "dev": "run-p dev:css dev:js"
   },
   "keywords": [],
   "author": "",
@@ -23,8 +22,6 @@
     "vite": "^7.2.6"
   },
   "devDependencies": {
-    "browser-sync": "^3.0.4",
-    "browser-sync-webpack-plugin": "^2.4.0",
     "npm-run-all": "^4.1.5"
   },
   "browserslist": [
