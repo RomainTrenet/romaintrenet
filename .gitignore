@@ -18,6 +18,8 @@
 /web/sites/*/files-private
 
 # Ignore paths that may contain temporary files
+/tmp
+/private
 /web/sites/*/translations
 /web/sites/*/tmp
 /web/sites/*/cache
