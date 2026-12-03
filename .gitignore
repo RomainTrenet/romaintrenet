@@ -8,6 +8,7 @@
 # Ignore configuration files that may contain sensitive information
 /web/sites/*/*settings*.php
 /web/sites/*/*services*.yml
+.env
 
 # Ignore paths that may contain user-generated content
 /web/sites/*/files
@@ -65,3 +66,9 @@
 /drupal
 /.editorconfig
 /.gitattributes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
